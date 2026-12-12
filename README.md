@@ -16,6 +16,13 @@ A comprehensive tree visualization platform that explores relationships across d
 - **Rich Metadata** - Detailed information about each entity (people, languages, species)
 - **Cross-platform** - Web-based interface accessible on any device
 
+## Language Graph Example
+
+This example traces the Romance languages from Latin and shows how Spanish branches into regional varieties.
+
+<img width="7630" height="3961" alt="Spanish-graph (3)" src="https://github.com/user-attachments/assets/9f45a9ba-fcdd-4289-8624-985d70ca561a" />
+
+
 ## 🏗️ Architecture
 
 ```
